@@ -77,7 +77,7 @@ The server exposes Prometheus metrics on an internal observability listener (**`
 Every commit on any branch is checked by:
 
 1. **golangci-lint** — static analysis with `gosec` enabled.
-2. **gosec (standalone)** — SAST via `gosec -quiet ./...` (v2.30.0, compatible with Go 1.27.3).
+2. **gosec (standalone)** — SAST via `gosec -quiet ./...` (v2.30.0, compatible with Go 1.27.5).
 3. **govulncheck** — vulnerability scan of the dependency graph; any finding fails the build and must be fixed (see the S5 policy in Security Considerations).
 4. **go test** — unit tests with coverage profile (uploaded as artifact).
 5. **Coverage gate** — total test coverage must be at least **95%** (checked via `go tool cover` after tests).

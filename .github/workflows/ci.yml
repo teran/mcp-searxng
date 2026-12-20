@@ -22,7 +22,7 @@ jobs:
 
       # Lint — bind to the standard build-system interface (R07/N31): `make
       # lint` runs golangci-lint (strict set incl. gosec) + standalone gosec
-      # (v2.30.0, compatible with the pinned Go 1.27.3) + go vet + govulncheck
+      # (v2.30.0, compatible with the pinned Go 1.27.5) + go vet + govulncheck
       # + go-arch-lint. Findings must be FIXED, not suppressed (S05).
       - name: Install lint tools
         run: |
