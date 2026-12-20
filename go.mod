@@ -1,6 +1,6 @@
 module github.com/teran/mcp-searxng
 
-go 1.27.3
+go 1.27.5
 
 require (
 	github.com/go-ozzo/ozzo-validation/v4 v4.5.0

@@ -108,7 +108,7 @@ e2e:
 	go test -tags e2e ./...
 
 ## Linters. gosec runs standalone (v2.30.0 — compatible with the pinned Go
-## 1.27.3 toolchain) and as a golangci-lint linter. go-arch-lint enforces the
+## 1.27.5 toolchain) and as a golangci-lint linter. go-arch-lint enforces the
 ## DDD/Clean layer edges (C07GO). Findings must be FIXED (C05GO/C06GO).
 lint:
 	golangci-lint run ./...

@@ -458,7 +458,7 @@ All classes: no persistence; nothing encrypted at rest (X04 N/A — stateless).
 
 ### Prerequisites
 
-- Go 1.27+
+- Go 1.27.5
 - golangci-lint (for linting)
 - goreleaser (for building/releasing)
 - gremlins (for mutation testing, optional)
@@ -490,7 +490,7 @@ This project follows **test-driven development (TDD)** — tests are written bef
 Every commit on any branch is checked by:
 
 1. **golangci-lint** — static analysis with `gosec` enabled.
-2. **gosec (standalone)** — SAST via `gosec -quiet ./...` (v2.30.0, compatible with Go 1.27.3).
+2. **gosec (standalone)** — SAST via `gosec -quiet ./...` (v2.30.0, compatible with Go 1.27.5).
 3. **govulncheck** — vulnerability scan of the dependency graph; any finding fails the build and must be fixed (see the S5 policy in Security Considerations).
 4. **go test** — unit tests with coverage profile.
 5. **Coverage gate** — total test coverage must be at least **95%**; the CI fails the build if the total falls below this threshold (checked via `go tool cover` after tests).
