@@ -88,7 +88,7 @@ In HTTP mode the MCP server listens on the `/` HTTP path via the Streamable HTTP
 
 Every tool is described by MCP `Annotations` (hints) plus a per-tool `Description` that doubles as the natural-language instruction guide for the calling model. The annotations tell clients how to treat each tool (read-only, idempotent, open-world, non-destructive); the `Description` is the natural-language guide for the model on how and when to use each tool.
 
-> Note: the pinned MCP SDK (`go-sdk v1.8.0`) exposes no dedicated per-tool `Instructions` field, so the instruction guide is carried in each tool's `Description`.
+> Note: the pinned MCP SDK (`go-sdk v1.9.1`) exposes no dedicated per-tool `Instructions` field, so the instruction guide is carried in each tool's `Description`.
 
 | Tool             | Title            | readOnlyHint | destructiveHint | idempotentHint | openWorldHint |
 |------------------|------------------|--------------|-----------------|----------------|---------------|
