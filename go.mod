@@ -3,7 +3,7 @@ module github.com/teran/mcp-searxng
 go 1.27.5
 
 require (
-	github.com/go-ozzo/ozzo-validation/v4 v4.5.0
+	github.com/go-ozzo/ozzo-validation/v4 v4.7.0
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/modelcontextprotocol/go-sdk v1.9.1
 	github.com/prometheus/client_golang v1.25.0
